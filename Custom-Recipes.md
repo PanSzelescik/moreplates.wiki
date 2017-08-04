@@ -5,7 +5,7 @@ For modifying recipes, I recommend CraftTweaker with ModTweaker. For create plat
 * [Compactor in press mode (1.12)](http://crafttweaker.readthedocs.io/en/latest/Mods/Modtweaker/ThermalExpansion/Compactor/)
 
 You can also use other machines and mods to change the crafting recipes.
-[CraftTweaker 1.10.2, 1.11.2, mods also work on 1.12](http://minetweaker3.powerofbytes.com/wiki/Main_Page)
+[CraftTweaker 1.10.2, 1.11.2, mods also work on 1.12](http://minetweaker3.powerofbytes.com/wiki/Main page)
 [ModTweaker 1.10.2, 1.11.2](http://minetweaker3.powerofbytes.com/wiki/ModTweaker)
 [CraftTweaker 1.12](http://crafttweaker.readthedocs.io/en/latest/)
 [ModTweaker 1.12](http://crafttweaker.readthedocs.io/en/latest/Mods/Modtweaker/Modtweaker/#modtweaker)
