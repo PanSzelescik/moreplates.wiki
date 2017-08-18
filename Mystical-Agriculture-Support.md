@@ -1,6 +1,4 @@
-Mod adds: (coming soon)
-* Base Essence Plate
-* Base Essence Gear
+Mod adds:
 * Inferium Plate
 * Inferium Gear
 * Prudentium Plate
