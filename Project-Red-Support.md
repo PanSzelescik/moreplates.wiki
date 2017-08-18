@@ -1,4 +1,4 @@
-Mod adds: (coming soon)
+Mod adds:
 * Electrotine Alloy Plate
 * Electrotine Alloy Gear
 * Red Alloy Plate
