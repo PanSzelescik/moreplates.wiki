@@ -1,3 +1,3 @@
-Mod adds: (coming soon)
+Mod adds:
 * Insanium Plate
 * Insanium Gear
